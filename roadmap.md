@@ -1,5 +1,3 @@
-# Welcome to the ProstoDiary_bot wiki!
-
 ## Общение
 Человек-Машина-Машина-Человек
 
