@@ -1,1 +1,3 @@
-Welcome to the ProstoDiary_bot wiki!
+ProstoDiary_bot wiki
+
+Бот Басковского - название?
